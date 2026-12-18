@@ -1,0 +1,55 @@
+{
+  "defaults": {
+    "currency": "VND",
+    "language": "vi",
+    "country": "VN",
+    "days_ahead": 60,
+    "start_offset_days": 1,
+    "adults": 1,
+    "seat_type": "economy",
+    "stops": "any",
+    "min_drop_amount": 100000,
+    "min_drop_percent": 5.0,
+    "drop_match_mode": "any",
+    "init_preview_count": 5
+  },
+  "routes": [
+    {
+      "id": "sgn-dad-oneway",
+      "name": "TP.HCM → Đà Nẵng (Một chiều)",
+      "enabled": true,
+      "origin": "DAD",
+      "destination": "SGN",
+      "trip_type": "one_way",
+      "days_ahead": 60,
+      "stops": "non_stop",
+      "min_drop_amount": 100000,
+      "min_drop_percent": 5.0,
+      "target_price": null
+    },
+    {
+      "id": "DAD-dad-roundtrip-4d",
+      "name": "Đà Nẵng ↔ Đà Nẵng (Khứ hồi 4 ngày)",
+      "enabled": true,
+      "origin": "DAD",
+      "destination": "DAD",
+      "trip_type": "round_trip",
+      "trip_days": 4,
+      "days_ahead": 60,
+      "stops": "non_stop",
+      "min_drop_amount": 150000,
+      "min_drop_percent": 5.0,
+      "target_price": null
+    },
+    {
+      "id": "sgn-DAD-oneway",
+      "name": "TP.HCM → Đà Nẵng (Một chiều)",
+      "enabled": false,
+      "origin": "SGN",
+      "destination": "DAD",
+      "trip_type": "one_way",
+      "days_ahead": 60,
+      "stops": "non_stop"
+    }
+  ]
+}
