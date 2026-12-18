@@ -18,8 +18,8 @@
       "id": "sgn-dad-oneway",
       "name": "TP.HCM → Đà Nẵng (Một chiều)",
       "enabled": true,
-      "origin": "DAD",
-      "destination": "SGN",
+      "origin": "SGN",
+      "destination": "DAD",
       "trip_type": "one_way",
       "days_ahead": 60,
       "stops": "non_stop",
@@ -28,10 +28,10 @@
       "target_price": null
     },
     {
-      "id": "DAD-dad-roundtrip-4d",
-      "name": "Đà Nẵng ↔ Đà Nẵng (Khứ hồi 4 ngày)",
+      "id": "sgn-dad-roundtrip-4d",
+      "name": "TP.HCM ↔ Đà Nẵng (Khứ hồi 4 ngày)",
       "enabled": true,
-      "origin": "DAD",
+      "origin": "SGN",
       "destination": "DAD",
       "trip_type": "round_trip",
       "trip_days": 4,
@@ -42,11 +42,11 @@
       "target_price": null
     },
     {
-      "id": "sgn-DAD-oneway",
-      "name": "TP.HCM → Đà Nẵng (Một chiều)",
+      "id": "dad-sgn-oneway",
+      "name": "Đà Nẵng → TP.HCM (Một chiều)",
       "enabled": false,
-      "origin": "SGN",
-      "destination": "DAD",
+      "origin": "DAD",
+      "destination": "SGN",
       "trip_type": "one_way",
       "days_ahead": 60,
       "stops": "non_stop"
