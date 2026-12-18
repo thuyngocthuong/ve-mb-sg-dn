@@ -1,0 +1,54 @@
+{
+  "routes": {
+    "sgn-dad-oneway": {
+      "name": "TP.HCM → Đà Nẵng (Một chiều)",
+      "origin": "SGN",
+      "destination": "DAD",
+      "trip_type": "one_way",
+      "currency": "VND",
+      "last_checked": "2026-12-18T03:55:25+00:00",
+      "dates": {
+        "2027-01-20": {
+          "price": 1294181.0,
+          "lowest_price": 1294181.0,
+          "return_date": null,
+          "updated_at": "2026-12-18T03:55:25+00:00"
+        },
+        "2027-01-24": {
+          "price": 1528181.0,
+          "lowest_price": 1528181.0,
+          "return_date": null,
+          "updated_at": "2026-12-18T03:55:25+00:00"
+        }
+      }
+    },
+    "sgn-dad-roundtrip-4d": {
+      "name": "TP.HCM ↔ Đà Nẵng (Khứ hồi 4 ngày)",
+      "origin": "SGN",
+      "destination": "DAD",
+      "trip_type": "round_trip",
+      "currency": "VND",
+      "last_checked": "2026-12-18T03:55:25+00:00",
+      "dates": {
+        "2026-12-31": {
+          "price": 3743362.0,
+          "lowest_price": 3743362.0,
+          "return_date": "2027-01-04",
+          "updated_at": "2026-12-18T03:55:25+00:00"
+        },
+        "2027-01-23": {
+          "price": 2693362.0,
+          "lowest_price": 2693362.0,
+          "return_date": "2027-01-27",
+          "updated_at": "2026-12-18T03:55:25+00:00"
+        },
+        "2027-01-26": {
+          "price": 2345362.0,
+          "lowest_price": 2345362.0,
+          "return_date": "2027-01-30",
+          "updated_at": "2026-12-18T03:55:25+00:00"
+        }
+      }
+    }
+  }
+}
