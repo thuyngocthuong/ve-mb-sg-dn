@@ -6,25 +6,115 @@
       "destination": "DAD",
       "trip_type": "one_way",
       "currency": "VND",
-      "last_checked": "2026-12-18T17:35:23+00:00",
+      "last_checked": "2026-12-19T19:39:09+00:00",
       "dates": {
-        "2027-01-20": {
+        "2026-12-21": {
+          "price": 1165181.0,
+          "lowest_price": 1165181.0,
+          "return_date": null,
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2026-12-26": {
           "price": 1294181.0,
           "lowest_price": 1294181.0,
           "return_date": null,
-          "updated_at": "2026-12-18T03:55:25+00:00"
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2026-12-27": {
+          "price": 1294181.0,
+          "lowest_price": 1294181.0,
+          "return_date": null,
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2026-12-28": {
+          "price": 1255181.0,
+          "lowest_price": 1255181.0,
+          "return_date": null,
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2026-12-31": {
+          "price": 1970181.0,
+          "lowest_price": 1970181.0,
+          "return_date": null,
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2027-01-01": {
+          "price": 1532181.0,
+          "lowest_price": 1532181.0,
+          "return_date": null,
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2027-01-05": {
+          "price": 1014181.0,
+          "lowest_price": 1014181.0,
+          "return_date": null,
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2027-01-14": {
+          "price": 1225181.0,
+          "lowest_price": 1225181.0,
+          "return_date": null,
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2027-01-18": {
+          "price": 1165181.0,
+          "lowest_price": 1165181.0,
+          "return_date": null,
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2027-01-20": {
+          "price": 1376181.0,
+          "lowest_price": 1294181.0,
+          "return_date": null,
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2027-01-22": {
+          "price": 1376181.0,
+          "lowest_price": 1376181.0,
+          "return_date": null,
+          "updated_at": "2026-12-19T19:39:09+00:00"
         },
         "2027-01-24": {
           "price": 1528181.0,
           "lowest_price": 1528181.0,
           "return_date": null,
-          "updated_at": "2026-12-18T03:55:25+00:00"
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2027-02-11": {
+          "price": 1288221.0,
+          "lowest_price": 1288221.0,
+          "return_date": null,
+          "updated_at": "2026-12-19T19:39:09+00:00"
         },
         "2027-02-12": {
           "price": 1165181.0,
           "lowest_price": 1165181.0,
           "return_date": null,
           "updated_at": "2026-12-18T17:35:23+00:00"
+        },
+        "2027-02-13": {
+          "price": 1014181.0,
+          "lowest_price": 1014181.0,
+          "return_date": null,
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2027-02-14": {
+          "price": 964221.0,
+          "lowest_price": 964221.0,
+          "return_date": null,
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2027-02-16": {
+          "price": 666181.0,
+          "lowest_price": 666181.0,
+          "return_date": null,
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2027-02-17": {
+          "price": 666181.0,
+          "lowest_price": 666181.0,
+          "return_date": null,
+          "updated_at": "2026-12-19T19:39:09+00:00"
         }
       }
     },
@@ -34,13 +124,31 @@
       "destination": "DAD",
       "trip_type": "round_trip",
       "currency": "VND",
-      "last_checked": "2026-12-19T04:41:34+00:00",
+      "last_checked": "2026-12-19T19:39:09+00:00",
       "dates": {
         "2026-12-31": {
-          "price": 3743362.0,
+          "price": 3789362.0,
           "lowest_price": 3743362.0,
           "return_date": "2027-01-04",
-          "updated_at": "2026-12-18T03:55:25+00:00"
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2027-01-02": {
+          "price": 2458362.0,
+          "lowest_price": 2458362.0,
+          "return_date": "2027-01-06",
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2027-01-11": {
+          "price": 2328362.0,
+          "lowest_price": 2328362.0,
+          "return_date": "2027-01-15",
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2027-01-17": {
+          "price": 2458362.0,
+          "lowest_price": 2458362.0,
+          "return_date": "2027-01-21",
+          "updated_at": "2026-12-19T19:39:09+00:00"
         },
         "2027-01-19": {
           "price": 2328362.0,
@@ -54,17 +162,71 @@
           "return_date": "2027-01-27",
           "updated_at": "2026-12-18T03:55:25+00:00"
         },
+        "2027-01-24": {
+          "price": 2693362.0,
+          "lowest_price": 2693362.0,
+          "return_date": "2027-01-28",
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2027-01-25": {
+          "price": 2482362.0,
+          "lowest_price": 2482362.0,
+          "return_date": "2027-01-29",
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
         "2027-01-26": {
           "price": 2345362.0,
           "lowest_price": 2345362.0,
           "return_date": "2027-01-30",
           "updated_at": "2026-12-18T03:55:25+00:00"
         },
+        "2027-01-28": {
+          "price": 2896362.0,
+          "lowest_price": 2896362.0,
+          "return_date": "2027-02-01",
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2027-01-31": {
+          "price": 3163362.0,
+          "lowest_price": 3163362.0,
+          "return_date": "2027-02-04",
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2027-02-03": {
+          "price": 4176362.0,
+          "lowest_price": 4176362.0,
+          "return_date": "2027-02-07",
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2027-02-05": {
+          "price": 4717002.0,
+          "lowest_price": 4717002.0,
+          "return_date": "2027-02-09",
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2027-02-06": {
+          "price": 4603002.0,
+          "lowest_price": 4603002.0,
+          "return_date": "2027-02-10",
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
         "2027-02-07": {
           "price": 4479402.0,
           "lowest_price": 4479402.0,
           "return_date": "2027-02-11",
           "updated_at": "2026-12-19T04:41:34+00:00"
+        },
+        "2027-02-08": {
+          "price": 4608362.0,
+          "lowest_price": 4608362.0,
+          "return_date": "2027-02-12",
+          "updated_at": "2026-12-19T19:39:09+00:00"
+        },
+        "2027-02-10": {
+          "price": 3911802.0,
+          "lowest_price": 3911802.0,
+          "return_date": "2027-02-14",
+          "updated_at": "2026-12-19T19:39:09+00:00"
         }
       }
     }
