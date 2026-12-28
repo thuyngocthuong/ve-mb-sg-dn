@@ -6,20 +6,8 @@
       "destination": "DAD",
       "trip_type": "one_way",
       "currency": "VND",
-      "last_checked": "2026-12-26T19:59:30+00:00",
+      "last_checked": "2026-12-28T05:43:12+00:00",
       "dates": {
-        "2026-12-26": {
-          "price": 1294181.0,
-          "lowest_price": 1294181.0,
-          "return_date": null,
-          "updated_at": "2026-12-19T19:39:09+00:00"
-        },
-        "2026-12-27": {
-          "price": 1512181.0,
-          "lowest_price": 1294181.0,
-          "return_date": null,
-          "updated_at": "2026-12-25T15:36:11+00:00"
-        },
         "2026-12-28": {
           "price": 1294181.0,
           "lowest_price": 1255181.0,
@@ -133,6 +121,12 @@
           "lowest_price": 1294181.0,
           "return_date": null,
           "updated_at": "2026-12-25T15:36:11+00:00"
+        },
+        "2027-01-17": {
+          "price": 1225181.0,
+          "lowest_price": 1225181.0,
+          "return_date": null,
+          "updated_at": "2026-12-28T05:43:12+00:00"
         },
         "2027-01-18": {
           "price": 1225181.0,
